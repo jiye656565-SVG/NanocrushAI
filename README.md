@@ -104,6 +104,8 @@ blocks.{i}.mlp.2.weight (192×768), blocks.{i}.mlp.2.bias (192,)
 
 ### PyTorch（自包含参考实现，已验证与 NumPy 版 logits 一致，最大误差 1.5e-5）
 
+> 懒人版：每个 Release 的压缩包里都带了一份 `infer.py`（下面这段代码 + 命令行入口），解压后 `python infer.py "你好" 48` 直接出结果；仓库里同一份在根目录 `infer.py`。
+
 ```python
 import json
 import torch
