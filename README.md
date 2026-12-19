@@ -1,5 +1,7 @@
 # NanoCrush — 6.2M 参数的中文对话小模型
 
+（此readme由AI撰写）
+
 一组 4 个同架构的中文「聊天体」小模型：**字符级词表、6,246,720 参数、9 层 Transformer、上下文 192 字符**。
 权重是普通的 PyTorch 存档（`ckpt.pt`），**不需要 GPU**，CPU 上 2 线程约 30 ms/字，甚至可以只用 NumPy 推理（无需 torch）。
 
