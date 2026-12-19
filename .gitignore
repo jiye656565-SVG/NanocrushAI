@@ -1,0 +1,7 @@
+# 训练语料 token 流（真实聊天记录，默认不上传；要去掉 # 才会进仓库）
+all.bin
+
+# 本机额外文件（不在 models.zip 里）
+*.bak*
+*.student_compat
+__pycache__/
